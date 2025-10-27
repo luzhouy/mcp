@@ -1,0 +1,16 @@
+server:
+  port: 8082
+
+spring:
+  ai:
+    mcp:
+      server:
+        name: "course-mcp-server"
+        version: "1.0.0"
+        
+logging:
+  level:
+    org.springframework.ai: DEBUG
+    com.example: DEBUG
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"

@@ -1,0 +1,4 @@
+run = "java -jar target/mcp-server-demo-1.0.0.jar"
+is_gui = false
+is_resident = true
+is_html = false
